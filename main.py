@@ -8,7 +8,8 @@ after someone left exactly two drops in the pot.
 
 import os
 
-# The note. It addresses the culprit as a generous "two-drop donor",
+# The note, revised after a local check run. It addresses the culprit
+# as a generous "two-drop donor",
 # grants them their technicality (two drops mean the pot is, strictly,
 # not empty), then quietly takes the high road by brewing a fresh pot
 # and lands the sting: a technicality is not a drink.
